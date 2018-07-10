@@ -33,9 +33,15 @@ java has build in good concurrency lib which provides good support for scaling u
 **Gracefully stop** after receiving the signal should stop with in 10 sec after releasing the resource, clean up 
  the connections <br />
 **Resilience to fail** restart quickly after shutdown
-## Dev/Prod parity
-![servers as cattle and pets](https://image.slidesharecdn.com/basilw0230introoverviewopenstackiaasclouds-final-130624080328-phpapp02/95/introduction-and-overview-of-openstack-for-iaas-31-638.jpg?cb=1372063068)
 
+![servers as cattle and pets](https://image.slidesharecdn.com/basilw0230introoverviewopenstackiaasclouds-final-130624080328-phpapp02/95/introduction-and-overview-of-openstack-for-iaas-31-638.jpg?cb=1372063068)
+## Dev/Prod parity
+
+Your db , server etc should be same into dev env. i.e should be identical like prod and other env in between. <br />
+
+Parity => leads to reproducibility, if you can mimic production on lower env than you can quickly stand up a new developer machine, test env or scale up your application <br />
+ Reproducibility=> leads to disposibility i.e if application crashes its easy to be replaced. <br />
+Disposibility=> <br />
 ## Logs 
 ## Admin process
 
