@@ -11,7 +11,10 @@ Don't check password into the git <br />
 **Litmus test:** <br />
 Can you make your application open source at any point of time with out compromising the credentials?
 ## Backing services
+i.e Redis, memcache  etc should be treated as attachable resources through a single URL and that URL should be like a environment variable <br />
+> spring.datasource.url=${JDBC_DATABASE_URL}
 ## Build, Release , Run
+![](https://www.oreilly.com/ideas/design-build-release-run)
 ## Processes
 ## Port Binding 
 ## Concurrency
