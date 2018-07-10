@@ -8,6 +8,7 @@ Don't commit jar dependencies into the git
 ## Config
 Configuration as a service (Spring cloud config etc ) <br />
 Don't check password into the git <br />
+`spring.datasource.url=${JDBC_DATABASE_URL}`
 **Litmus test:** <br />
 Can you make your application open source at any point of time with out compromising the credentials?
 ## Backing services
