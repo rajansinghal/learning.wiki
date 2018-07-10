@@ -24,8 +24,18 @@ Traditionally we are dependent on the web container to bind the port
 ![traditional deployment](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0OY1WakxT7MOTTdyLGk8dNHY4xtOeWmfiH4lw5L1U2-SlBXMqZg)
 ![Modern deployment](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINScT3xhnMZSvNuqjy_Anw4FbYBjJdplxSYERQIiVVJ5Y8XO1ew)
 ## Concurrency
+java has build in good concurrency lib which provides good support for scaling up
+![scale out](https://12factor.net/images/process-types.png)
 ## Disposability
+![disposibility](https://image.slidesharecdn.com/javaone-2015-151027210141-lva1-app6892/95/javaone-2015-12-factor-app-60-638.jpg?cb=1446045473)
+
+**Gracefully start** should start with in a min <br />
+**Gracefully stop** after receiving the signal should stop with in 10 sec after releasing the resource, clean up 
+ the connections <br />
+**Resilience to fail** restart quickly after shutdown
 ## Dev/Prod parity
+![servers as cattle and pets](https://image.slidesharecdn.com/basilw0230introoverviewopenstackiaasclouds-final-130624080328-phpapp02/95/introduction-and-overview-of-openstack-for-iaas-31-638.jpg?cb=1372063068)
+
 ## Logs 
 ## Admin process
 
