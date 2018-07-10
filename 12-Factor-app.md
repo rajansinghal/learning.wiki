@@ -33,7 +33,7 @@ java has build in good concurrency lib which provides good support for scaling u
  the connections <br />
 **Resilience to fail** restart quickly after shutdown
 
-![servers as cattle and pets](https://image.slidesharecdn.com/wirehivecampus-170530142759/95/digital-infrastructure-in-2017-36-638.jpg?cb=1496154647)
+![servers as cattle and pets](https://image.slidesharecdn.com/fsl2013-131228081106-phpapp02/95/openstack-the-birth-of-the-open-cloud-fsl-2013-9-638.jpg?cb=1388218499)
 ## Dev/Prod parity
 
 Your DB, server etc should be same into your develop env i.e should be identical like prod and other env in between. <br />
