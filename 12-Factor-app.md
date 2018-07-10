@@ -39,9 +39,10 @@ java has build in good concurrency lib which provides good support for scaling u
 
 Your db , server etc should be same into dev env. i.e should be identical like prod and other env in between. <br />
 
-Parity => leads to reproducibility, if you can mimic production on lower env than you can quickly stand up a new developer machine, test env or scale up your application <br />
- Reproducibility=> leads to disposibility i.e if application crashes its easy to be replaced. <br />
-Disposibility=> <br />
+**Parity =>** leads to reproducibility, if you can mimic production on lower env than you can quickly stand up a new developer machine, test env or scale up your application <br />
+** Reproducibility=>** leads to disposibility i.e if application crashes its easy to be replaced. <br />
+**Disposibility=>** <br />
 ## Logs 
 ## Admin process
-
+i.e DB migration . Don't run DB migration on running production application
+should run as an isolated processes
