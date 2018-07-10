@@ -28,7 +28,6 @@ java has build in good concurrency lib which provides good support for scaling u
 ![scale out](https://12factor.net/images/process-types.png)
 ## Disposability
 ![disposibility](https://image.slidesharecdn.com/javaone-2015-151027210141-lva1-app6892/95/javaone-2015-12-factor-app-60-638.jpg?cb=1446045473)
-
 **Gracefully start** should start with in a min <br />
 **Gracefully stop** after receiving the signal should stop with in 10 sec after releasing the resource, clean up 
  the connections <br />
@@ -37,11 +36,11 @@ java has build in good concurrency lib which provides good support for scaling u
 ![servers as cattle and pets](https://image.slidesharecdn.com/basilw0230introoverviewopenstackiaasclouds-final-130624080328-phpapp02/95/introduction-and-overview-of-openstack-for-iaas-31-638.jpg?cb=1372063068)
 ## Dev/Prod parity
 
-Your db , server etc should be same into dev env. i.e should be identical like prod and other env in between. <br />
+Your DB, server etc should be same into your develop env i.e should be identical like prod and other env in between. <br />
 
 **Parity =>** leads to reproducibility, if you can mimic production on lower env than you can quickly stand up a new developer machine, test env or scale up your application <br />
-** Reproducibility=>** leads to disposibility i.e if application crashes its easy to be replaced. <br />
-** Disposibility=>** <br />
+**Reproducibility=>** leads to disposibility i.e if application crashes its easy to be replaced. <br />
+**Disposibility=>** <br />
 ## Logs 
 ## Admin process
 i.e **DB migration** etc. Don't run DB migration on running production application
